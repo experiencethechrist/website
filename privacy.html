@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Experience The Christ (ETC)</title>
+<meta name="robots" content="index,follow">
+<style>
+:root{--paper:#f7f4eb;--card:#fffdf7;--ink:#243b34;--muted:#5c6a60;--green:#1f5b4c;--deep:#17392c;--gold:#d4a246;--line:#e2dfd2}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.75 -apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Noto Sans Devanagari','Noto Sans Bengali',sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 22px 60px}
+a{color:var(--green)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.langs button{border:1px solid var(--line);background:transparent;border-radius:20px;padding:4px 11px;font:13px sans-serif;color:var(--muted);cursor:pointer}
+.langs button.on{background:var(--deep);border-color:var(--deep);color:#fbf6e9}
+h1{font:400 34px/1.2 Georgia,serif;margin:0 0 6px}
+h2{font:400 22px Georgia,serif;margin:30px 0 6px}
+.meta{color:var(--muted);font-size:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:18px 0}
+</style>
+</head>
+<body><div class="wrap">
+<div class="top"><a href="./">← Experience The Christ</a>
+<nav class="langs"><button data-l="en">EN</button> <button data-l="ko">한국어</button></nav></div>
+<div id="body"></div>
+</div>
+<script>
+const P={
+en:`<h1>Privacy Policy</h1><p class="meta">Experience The Christ (ETC) · Last updated 3 December 2026 · Pilot version</p>
+<div class="box">In short: ETC is free and has no advertising. We do not sell your personal information or share it for marketing. During the pilot, most of what you do in the app stays on your own device.</div>
+<h2>Who we are</h2><p>ETC is a non-commercial ministry initiative of Healing Grass Co., Ltd., 240 Garak-ro, Songpa-gu, Seoul, Republic of Korea. Contact: <a href="mailto:etc@experiencethechrist.com">etc@experiencethechrist.com</a>.</p>
+<h2>What we collect</h2><p><b>On your device:</b> your nickname, language, reading progress, highlights, notes, quiet-time choices and settings. These are stored in the app on your phone.</p><p><b>When you share a prayer request:</b> the text you write, your nickname and the country you choose, so others can pray for you. Please share only what is needed for prayer.</p><p><b>When you sign in:</b> a basic account identifier from the sign-in method you choose (for example Google, Apple, Kakao, Naver, or a phone number in India).</p><p><b>When you write to us:</b> your message and the contact details you give.</p>
+<h2>How we use it</h2><p>Only to run the app: showing your prayer requests to the prayer family, letting you know when someone prays, keeping the community safe from abuse, and answering your messages.</p>
+<h2>Safety and review</h2><p>Shared prayer requests may be checked automatically and by our team to prevent abuse, scams or harmful content. Reports from users are reviewed by our team.</p>
+<h2>Your choices</h2><p>You can delete your prayer requests, change your nickname, and delete your account in Settings. To ask for a copy or deletion of your data, write to <a href="mailto:etc@experiencethechrist.com">etc@experiencethechrist.com</a>.</p>
+<h2>Children</h2><p>ETC is intended for users aged 14 and over. If you are younger, please use it with a parent or guardian.</p>
+<h2>Changes</h2><p>This policy will be updated before public launch and whenever our practices change. The date above shows the latest version.</p>`,
+ko:`<h1>개인정보 처리방침</h1><p class="meta">Experience The Christ (ETC) · 최종 수정 2026년 12월 3일 · 시범 운영판</p>
+<div class="box">요약: ETC는 무료이며 광고가 없습니다. 개인정보를 판매하거나 마케팅 목적으로 공유하지 않습니다. 시범 운영 기간에는 앱에서 하시는 대부분의 활동이 사용자 기기에만 저장됩니다.</div>
+<h2>운영 주체</h2><p>ETC는 (주)힐링그래스(서울특별시 송파구 가락로 240)의 비상업적 사역 이니셔티브입니다. 문의: <a href="mailto:etc@experiencethechrist.com">etc@experiencethechrist.com</a></p>
+<h2>수집하는 정보</h2><p><b>기기에 저장:</b> 닉네임, 언어, 읽기 진도, 밑줄과 메모, 큐티 선택 및 설정.</p><p><b>기도 제목을 나눌 때:</b> 작성한 내용, 닉네임, 선택한 국가 — 다른 성도들이 함께 기도할 수 있도록 합니다. 기도에 필요한 내용만 나눠 주세요.</p><p><b>로그인할 때:</b> 선택한 로그인 방식(구글, 애플, 카카오, 네이버, 인도의 경우 휴대폰 번호 등)의 기본 계정 식별 정보.</p><p><b>문의하실 때:</b> 보내신 메시지와 연락처.</p>
+<h2>이용 목적</h2><p>앱 운영에만 사용합니다: 기도 가족에게 기도 제목 표시, 누군가 기도했을 때 알림, 악용 방지와 공동체 보호, 문의 답변.</p>
+<h2>안전과 검토</h2><p>나눈 기도 제목은 악용, 사기, 유해 콘텐츠를 막기 위해 자동 및 운영팀의 검토를 받을 수 있습니다. 사용자 신고는 운영팀이 확인합니다.</p>
+<h2>이용자의 권리</h2><p>설정에서 기도 제목 삭제, 닉네임 변경, 계정 삭제를 할 수 있습니다. 정보 열람이나 삭제 요청은 <a href="mailto:etc@experiencethechrist.com">etc@experiencethechrist.com</a>으로 연락 주세요.</p>
+<h2>아동</h2><p>ETC는 만 14세 이상을 대상으로 합니다. 그보다 어린 경우 보호자와 함께 이용해 주세요.</p>
+<h2>변경</h2><p>정식 출시 전, 그리고 운영 방식이 바뀔 때 이 방침을 업데이트합니다. 위 날짜가 최신 버전입니다.</p>`};
+function setLang(l){if(!P[l])l='en';document.documentElement.lang=l;document.getElementById('body').innerHTML=P[l];document.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));try{localStorage.setItem('etc-lang',l)}catch(_){}}
+document.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+let s='';try{s=localStorage.getItem('etc-lang')||''}catch(_){}if(!s){const n=(navigator.language||'en').slice(0,2);s=P[n]?n:'en'}
+setLang(s);
+</script>
+</body></html>

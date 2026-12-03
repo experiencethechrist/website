@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experience The Christ (ETC) · A free Christian companion app</title>
+<meta name="description" content="Experience The Christ (ETC) is a free, non-commercial Christian companion app for prayer, Scripture and quiet time in English, Korean, Hindi and Bengali.">
+<meta property="og:title" content="Experience The Christ (ETC)">
+<meta property="og:description" content="A free Christian companion app for prayer, Scripture and quiet time.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5b4c'/%3E%3Crect x='28' y='10' width='8' height='44' rx='4' fill='%23d4a246'/%3E%3Crect x='17' y='20' width='30' height='8' rx='4' fill='%23d4a246'/%3E%3C/svg%3E">
+<style>
+:root{--paper:#f7f4eb;--card:#fffdf7;--ink:#243b34;--muted:#5c6a60;--green:#1f5b4c;--deep:#17392c;--gold:#d4a246;--gold-ink:#99632f;--line:#e2dfd2;--serif:Georgia,'Times New Roman','Noto Serif KR','Noto Serif Devanagari','Noto Serif Bengali',serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Noto Sans Devanagari','Noto Sans Bengali',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(247,244,235,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--serif);font-size:18px;white-space:nowrap}
+.brand svg{height:30px;width:auto}
+.langs{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.langs button{border:1px solid var(--line);background:transparent;border-radius:20px;padding:4px 11px;font:13px var(--sans);color:var(--muted);cursor:pointer}
+.langs button.on{background:var(--deep);border-color:var(--deep);color:#fbf6e9}
+.hero{background:radial-gradient(circle at 80% 10%,#2c6b58 0%,var(--deep) 60%);color:#fbf6e9;padding:84px 0 92px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero .mark{height:64px;margin-bottom:22px}
+.hero h1{font:400 50px/1.12 var(--serif);margin:0 0 18px;letter-spacing:-.5px}
+.hero p.lead{font-size:20px;color:#d8e5dc;margin:0 0 26px;max-width:34em}
+.pill{display:inline-block;border:1px solid #d4a24688;color:#f1d79e;border-radius:30px;padding:6px 16px;font-size:14px}
+.langline{margin-top:20px;color:#b9cdbf;font-size:15px}
+.phones{position:relative;height:440px}
+.phones img{position:absolute;width:210px;border-radius:26px;box-shadow:0 30px 60px #0007;border:6px solid #0d241b}
+.phones img:nth-child(1){left:0;top:30px;transform:rotate(-5deg)}
+.phones img:nth-child(2){right:0;top:0;transform:rotate(4deg)}
+section{padding:76px 0}
+h2{font:400 34px/1.2 var(--serif);margin:0 0 14px}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:12px;color:var(--gold-ink);font-weight:600;margin-bottom:8px}
+.sub{color:var(--muted);max-width:40em;margin:0 0 34px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+.card .ic{width:44px;height:44px;border-radius:14px;background:#e7efe5;display:grid;place-items:center;margin-bottom:14px}
+.card .ic svg{width:22px;height:22px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font:400 21px var(--serif);margin:0 0 6px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.shots img{width:100%;border-radius:18px;border:1px solid var(--line);box-shadow:0 12px 30px #24483b1f}
+.verse{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+.verse blockquote{font:400 28px/1.45 var(--serif);margin:0 auto 12px;max-width:30em}
+.verse cite{color:var(--gold-ink);font-style:normal;letter-spacing:1px}
+.verse p{color:var(--muted);max-width:38em;margin:22px auto 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.faith{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}
+.faith ul{margin:0;padding-left:20px}
+.faith li{margin:6px 0}
+.note{margin-top:18px;padding:16px 18px;background:#fbf3e2;border-left:4px solid var(--gold);border-radius:10px;font-size:15.5px}
+.founder{display:flex;gap:20px;align-items:flex-start}
+.avatar{flex:0 0 64px;height:64px;border-radius:50%;background:var(--deep);color:#f1d79e;display:grid;place-items:center;font:28px var(--serif)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.fact{border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--card)}
+.fact b{display:block;font:400 19px var(--serif);margin-bottom:4px}
+.fact span{color:var(--muted);font-size:15px}
+.partner{background:#fbf3e2;border-color:#ecd9b0}.partner .pv{font-family:var(--serif);font-style:italic;color:#7a5a2e;margin:18px 0}
+.contact{background:var(--deep);color:#fbf6e9;border-radius:26px;padding:44px;text-align:center}
+.contact h2{color:#fbf6e9}
+.contact p{color:#cfe0d3;max-width:36em;margin:0 auto 22px}
+.btn{display:inline-block;background:var(--gold);color:#1d2a22;text-decoration:none;font-weight:600;padding:13px 26px;border-radius:30px}
+footer{padding:36px 0 50px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer a{color:var(--muted)}
+[lang=hi] body,[lang=bn] body{line-height:1.85}
+@media (max-width:820px){
+ .hero{padding:56px 0 64px}.hero .wrap,.two{grid-template-columns:1fr}
+ .hero h1{font-size:38px}.phones{height:360px;max-width:380px;margin:0 auto;width:100%}.phones img{width:170px}
+ .cards,.facts{grid-template-columns:1fr}.shots{grid-template-columns:repeat(2,1fr)}
+ .brand span{display:none}section{padding:56px 0}.contact{padding:32px 22px}
+ .verse blockquote{font-size:23px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#top" aria-label="Experience The Christ">
+  <svg viewBox="40 46 240 120" aria-hidden="true"><text x="92" y="160" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="100" fill="#1f5b4c">E</text><text x="228" y="160" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="100" fill="#1f5b4c">C</text><rect x="153.5" y="52" width="13" height="108" rx="6.5" fill="#d4a246"/><rect x="126.5" y="75.7" width="67" height="13" rx="6.5" fill="#d4a246"/></svg>
+  <span>Experience The Christ</span></a>
+ <nav class="langs" aria-label="Language">
+  <button data-l="en">EN</button><button data-l="ko">한국어</button>
+ </nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+ <div>
+  <svg class="mark" viewBox="40 46 240 120" aria-hidden="true"><text x="92" y="160" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="100" fill="#fbf6e9">E</text><text x="228" y="160" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="100" fill="#fbf6e9">C</text><rect x="153.5" y="52" width="13" height="108" rx="6.5" fill="#d4a246"/><rect x="126.5" y="75.7" width="67" height="13" rx="6.5" fill="#d4a246"/></svg>
+  <h1 data-t="h1"></h1>
+  <p class="lead" data-t="lead"></p>
+  <span class="pill" data-t="status"></span>
+  <p class="langline">English · 한국어 · हिन्दी · বাংলা</p>
+ </div>
+ <div class="phones"><img src="home.jpg" alt="" loading="eager"><img src="qt.jpg" alt=""></div>
+</div></section>
+
+<section id="what"><div class="wrap">
+ <div class="eyebrow" data-t="whatEy"></div>
+ <h2 data-t="whatH"></h2>
+ <p class="sub" data-t="whatP"></p>
+ <div class="cards">
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div><h3 data-t="c1h"></h3><p data-t="c1p"></p></div>
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3 data-t="c2h"></h3><p data-t="c2p"></p></div>
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/></svg></div><h3 data-t="c3h"></h3><p data-t="c3p"></p></div>
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h5v18H6a2 2 0 0 1-2-2zM20 5a2 2 0 0 0-2-2h-5v18h5a2 2 0 0 0 2-2z"/></svg></div><h3 data-t="c4h"></h3><p data-t="c4p"></p></div>
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 13a9 9 0 0 1 18 0v4a2 2 0 0 1-2 2h-1v-6h3M3 13h3v6H5a2 2 0 0 1-2-2z"/></svg></div><h3 data-t="c5h"></h3><p data-t="c5p"></p></div>
+  <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 9h14"/></svg></div><h3 data-t="c6h"></h3><p data-t="c6p"></p></div>
+ </div>
+ <div class="shots"><img src="home.jpg" alt="" loading="lazy"><img src="qt.jpg" alt="" loading="lazy"><img src="prayer.jpg" alt="" loading="lazy"><img src="bible.jpg" alt="" loading="lazy"></div>
+</div></section>
+
+<section class="verse"><div class="wrap">
+ <blockquote data-t="verse"></blockquote>
+ <cite data-t="verseRef"></cite>
+ <p data-t="verseP"></p>
+</div></section>
+
+<section id="believe"><div class="wrap two">
+ <div>
+  <div class="eyebrow" data-t="belEy"></div>
+  <h2 data-t="belH"></h2>
+  <p data-t="belP"></p>
+  <div class="note" data-t="belNote"></div>
+ </div>
+ <div class="faith"><ul data-t="belList"></ul></div>
+</div></section>
+
+<section id="who" style="padding-top:0"><div class="wrap">
+ <div class="eyebrow" data-t="whoEy"></div>
+ <h2 data-t="whoH"></h2>
+ <p data-t="whoP" style="max-width:46em;margin:0"></p>
+ <div class="facts">
+  <div class="fact"><b data-t="f1b"></b><span data-t="f1s"></span></div>
+  <div class="fact"><b data-t="f2b"></b><span data-t="f2s"></span></div>
+  <div class="fact"><b data-t="f3b"></b><span data-t="f3s"></span></div>
+ </div>
+</div></section>
+
+<section id="partner" style="padding-top:0"><div class="wrap">
+ <div class="faith partner">
+  <div class="eyebrow" data-t="parEy"></div>
+  <h2 data-t="parH"></h2>
+  <p data-t="parP"></p>
+  <ul data-t="parList"></ul>
+  <p class="pv" data-t="parV"></p>
+  <a class="btn" href="mailto:etc@experiencethechrist.com?subject=Partnering%20with%20ETC" data-t="parBtn"></a>
+ </div>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap">
+ <div class="contact">
+  <h2 data-t="conH"></h2>
+  <p data-t="conP"></p>
+  <a class="btn" href="mailto:etc@experiencethechrist.com">etc@experiencethechrist.com</a>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <div><span data-t="foot"></span><br>© <span id="yr">2026</span> Healing Grass Co., Ltd. · 서울특별시 송파구 가락로 240</div>
+ <div><a href="privacy.html" data-t="privacy"></a> · <a href="mailto:etc@experiencethechrist.com">etc@experiencethechrist.com</a></div>
+</div></footer>
+
+<script>
+const T={
+en:{h1:"Experience The Christ",lead:"A free Christian companion for prayer, Scripture and quiet time — helping believers know Jesus personally and pray for one another around the world.",status:"Now in pilot testing · Public launch planned for 2027",
+whatEy:"What ETC is",whatH:"A quiet place to meet with Jesus every day",whatP:"ETC brings together the Bible, a guided quiet time and a worldwide prayer family in one simple app. It is free, has no advertising and does not sell anyone’s content or data.",
+c1h:"Quiet Time",c1p:"A short daily passage chosen for where your heart is today, with prayer, reflection, underlining and gentle hymns on guitar and flute.",
+c2h:"Prayer Family",c2p:"Share a prayer request and know that brothers and sisters in other countries are praying with you — and pray for them in return.",
+c3h:"Bible & classic books",c3p:"Read and listen to Scripture in four languages, with chapter guides and Christian classics such as The Pilgrim’s Progress.",
+verse:"“That I may know Him and the power of His resurrection, and the fellowship of His sufferings.”",verseRef:"PHILIPPIANS 3:10",verseP:"Our name comes from this prayer of the apostle Paul. ETC is not about information about Jesus, but about knowing Him — walking with Him day by day in His Word, in prayer, and together with His people.",
+belEy:"What we believe",belH:"Interdenominational, rooted in the historic faith",belP:"ETC serves believers from all evangelical and mainline churches. We are not a church and do not replace the local church; we encourage every user to belong to and serve in a local congregation.",
+belNote:"We have no affiliation with any group that major Korean or international denominations have declared heretical. We do not teach new revelations, add to Scripture, or point to any living person as a messiah. We reject such teachings.",
+belList:"<li>We confess the <b>Apostles’ Creed</b> and the <b>Nicene Creed</b>.</li><li>One God, eternally existing as Father, Son and Holy Spirit.</li><li>Jesus Christ is fully God and fully man, who died for our sins, rose bodily and will return.</li><li>Salvation is by grace alone, through faith alone, in Christ alone.</li><li>The 66 books of the Old and New Testaments are the complete and inspired Word of God.</li><li>The Holy Spirit gives new life and builds up the one Church of Jesus Christ.</li>",
+whoEy:"Who we are",whoH:"A ministry initiative of Healing Grass",
+
+f1b:"Non-commercial",f1s:"Free to use, no ads, no selling of content or personal data.",f2b:"Supported by business",f2s:"Funded by Healing Grass Co., Ltd., Seoul, so that the ministry stays free.",f3b:"Four languages",f3s:"English, Korean, Hindi and Bengali — with more to come.",
+conH:"Write to us",conP:"For questions, partnership, or permission and licensing enquiries, please contact us. We reply personally.",
+foot:"Experience The Christ is a non-commercial ministry initiative of Healing Grass Co., Ltd.",privacy:"Privacy"},
+ko:{h1:"Experience The Christ",lead:"기도와 말씀과 큐티를 위한 무료 크리스천 동반자 앱 — 예수님을 인격적으로 알아가고, 전 세계 성도들이 서로를 위해 기도하도록 돕습니다.",status:"현재 시범 운영 중 · 2027년 정식 출시 예정",
+whatEy:"ETC 소개",whatH:"매일 예수님을 만나는 고요한 자리",whatP:"ETC는 성경, 묵상 큐티, 그리고 전 세계 기도 가족을 하나의 앱에 담았습니다. 무료이며 광고가 없고, 누구의 콘텐츠나 개인정보도 판매하지 않습니다.",
+c1h:"큐티",c1p:"오늘 내 마음에 맞게 고른 짧은 본문과 기도, 묵상, 밑줄 긋기, 그리고 기타와 플루트로 연주한 잔잔한 찬송가.",
+c2h:"기도 가족",c2p:"기도 제목을 나누면 다른 나라의 형제자매들이 함께 기도합니다. 그리고 나도 그들을 위해 기도합니다.",
+c3h:"성경과 기독교 고전",c3p:"네 가지 언어로 성경을 읽고 듣고, 장별 안내와 『천로역정』 같은 기독교 고전도 함께 누립니다.",
+verse:"“내가 그리스도와 그 부활의 권능과 그 고난에 참여함을 알고자 하여”",verseRef:"빌립보서 3:10",verseP:"우리의 이름은 사도 바울의 이 고백에서 왔습니다. ETC는 예수님에 관한 지식이 아니라, 말씀과 기도 안에서 그리고 성도들과 함께 날마다 그분을 아는 삶을 위한 것입니다.",
+belEy:"우리의 신앙",belH:"초교파, 역사적 정통 신앙 위에",belP:"ETC는 모든 복음주의 및 정통 교단의 성도들을 섬깁니다. 우리는 교회가 아니며 지역 교회를 대신하지 않습니다. 모든 사용자가 지역 교회에 속하여 섬기도록 권합니다.",
+belNote:"우리는 한국 및 세계 주요 교단이 이단으로 규정한 어떤 단체와도 관련이 없습니다. 새로운 계시를 가르치거나 성경에 더하지 않으며, 살아 있는 어떤 사람도 메시아로 가리키지 않습니다. 그러한 가르침을 단호히 거부합니다.",
+belList:"<li><b>사도신경</b>과 <b>니케아 신경</b>을 고백합니다.</li><li>성부, 성자, 성령으로 영원히 계시는 한 분 하나님을 믿습니다.</li><li>예수 그리스도는 참 하나님이시며 참 사람이시고, 우리 죄를 위해 죽으시고 몸으로 부활하셨으며 다시 오십니다.</li><li>구원은 오직 은혜로, 오직 믿음으로, 오직 그리스도 안에서 얻습니다.</li><li>신구약 66권은 하나님의 감동으로 된 완전한 말씀입니다.</li><li>성령께서 새 생명을 주시고 예수 그리스도의 하나 된 교회를 세우십니다.</li>",
+whoEy:"우리는 누구인가",whoH:"(주)힐링그래스의 사역 이니셔티브",
+
+f1b:"비상업적 운영",f1s:"무료, 광고 없음, 콘텐츠와 개인정보를 판매하지 않습니다.",f2b:"사업으로 후원",f2s:"사역이 무료로 유지되도록 서울의 (주)힐링그래스가 재정을 감당합니다.",f3b:"네 가지 언어",f3s:"영어, 한국어, 힌디어, 벵골어 — 앞으로 더 늘어납니다.",
+conH:"문의하기",conP:"궁금한 점, 협력, 저작권 사용 허락 문의는 언제든 연락해 주세요. 직접 답장드립니다.",
+foot:"Experience The Christ는 (주)힐링그래스의 비상업적 사역 이니셔티브입니다.",privacy:"개인정보 처리방침"}};
+Object.assign(T.en,{
+lead:"A free Christian companion app that unites believers around the world in prayer, grounds them in God’s Word, and equips them to stand firm and share the hope of the gospel.",
+whatEy:"What makes ETC different",whatH:"More than a Bible app — a praying, equipped family",
+whatP:"There are many good Bible and quiet-time apps. ETC brings believers together as one family: praying for each other, praying for God’s mission around the world, and growing in the confidence to stand firm in the truth and to share it with love.",
+c1h:"A worldwide prayer family",c1p:"Share a prayer request and know that brothers and sisters in other nations are praying with you. Then pray for them in return, and hear when your prayers are answered.",
+c2h:"Praying for the nations",c2p:"Mission news from the field invites every believer to pray for the gospel to reach people and places where Christ is not yet known.",
+c3h:"The full armour of God",c3p:"Our Faith Defence section gives clear, biblical answers to common questions and to false teachings, so believers are not shaken or misled (Ephesians 6:10–18).",
+c4h:"Ready to give an answer",c4p:"Bible studies help believers explain their faith “with gentleness and respect” to people of every background and belief (1 Peter 3:15).",
+c5h:"Scripture and classics, any time",c5p:"Read and listen to the Bible in four languages — traditional audio Bibles and dramatised audio options — plus Christian classics such as The Pilgrim’s Progress.",
+c6h:"A daily quiet time",c6p:"A short passage chosen for where your heart is today, with prayer, reflection, underlining and gentle hymns on guitar and flute.",
+whoH:"A ministry initiative of Healing Grass",
+whoP:"ETC is created and funded by Healing Grass Co., Ltd., a Seoul-based company that supports this ministry through its business so the app can stay free for everyone. The work is carried out by an interdenominational team of believers, led by an ordained pastor with more than twenty years of cross-cultural mission experience."});
+Object.assign(T.ko,{
+lead:"전 세계 성도들을 기도로 하나 되게 하고, 말씀 위에 굳게 세우며, 진리에 서서 복음의 소망을 전하도록 준비시키는 무료 크리스천 동반자 앱입니다.",
+whatEy:"ETC가 다른 점",whatH:"성경 앱을 넘어 — 함께 기도하고 무장하는 가족",
+whatP:"좋은 성경 앱과 큐티 앱은 많습니다. ETC는 성도들을 한 가족으로 묶습니다. 서로를 위해 기도하고, 전 세계 하나님의 선교를 위해 기도하며, 진리에 굳게 서서 그 진리를 사랑으로 전하는 담대함을 함께 키워 갑니다.",
+c1h:"전 세계 기도 가족",c1p:"기도 제목을 나누면 다른 나라의 형제자매들이 함께 기도합니다. 나도 그들을 위해 기도하고, 응답의 소식을 함께 듣습니다.",
+c2h:"열방을 위한 기도",c2p:"선교 현장의 소식을 통해 아직 그리스도를 알지 못하는 사람들과 지역에 복음이 전해지도록 모든 성도가 함께 기도합니다.",
+c3h:"하나님의 전신갑주",c3p:"‘믿음 지키기’ 코너는 흔한 질문과 잘못된 가르침에 대해 성경적이고 분명한 답을 제공하여, 성도들이 흔들리거나 미혹되지 않도록 돕습니다(엡 6:10–18).",
+c4h:"대답할 것을 준비하라",c4p:"성경공부를 통해 어떤 배경과 신앙을 가진 사람에게도 ‘온유와 두려움으로’ 자신의 믿음을 설명할 수 있도록 돕습니다(벧전 3:15).",
+c5h:"언제든 말씀과 고전을",c5p:"네 가지 언어로 성경을 읽고 듣습니다 — 전통적인 오디오 성경과 드라마 성경까지. 『천로역정』 같은 기독교 고전도 함께 누립니다.",
+c6h:"매일의 큐티",c6p:"오늘 내 마음에 맞게 고른 짧은 본문과 기도, 묵상, 밑줄 긋기, 그리고 기타와 플루트로 연주한 잔잔한 찬송가.",
+whoH:"(주)힐링그래스의 사역 이니셔티브",
+whoP:"ETC는 서울의 (주)힐링그래스가 만들고 재정을 감당합니다. 회사는 사업을 통해 이 사역을 후원하며, 앱이 모든 사람에게 무료로 유지되도록 합니다. 사역은 초교파 성도들로 이루어진 팀이 맡고 있으며, 20년 이상 타문화 선교 경험을 가진 안수받은 목사가 이끌고 있습니다."});
+Object.assign(T.en,{whoEy:"Who we are",whoH:"Soli Deo Gloria — all glory to God alone",
+whoP:"Experience The Christ is a ministry initiative of Healing Grass, a small company in Seoul that has chosen to use its business for the Great Commission of our Lord (Matthew 28:19–20). Today the company carries the costs of the app, so that ETC can stay free for everyone. But to keep ETC running, to equip believers and to share the gospel with the unreached, we need more partners to stand with us.<br><br>We long for believers scattered across the world to know Jesus more deeply, to pray for one another as one family, and to be ready to share the good news with those who have never heard it.<br><br>We are glad to be known by our faith and our work rather than by our names. Churches and ministry partners are welcome to contact us for references.",
+parEy:"Partner with us",parH:"This work is bigger than one small company",parP:"Every new language, every server and every translation has a cost — and every prayer matters even more. If your heart is stirred, we would love you to join us.",
+parList:"<li><b>Pray</b> for ETC and for everyone who will use it.</li><li><b>Share your gifts</b> — translation, design, theological review or technical help.</li><li><b>Partner with us</b> so that ETC stays free and ad-free for every believer, in every language.</li>",
+parV:"“The harvest is plentiful, but the workers are few.” — Matthew 9:37",parBtn:"Become a partner",
+f2s:"Healing Grass Co., Ltd., Seoul, carries the costs today — partners help it grow."});
+Object.assign(T.ko,{whoEy:"우리는 누구인가",whoH:"Soli Deo Gloria — 오직 하나님께 영광",
+whoP:"Experience The Christ는 서울의 작은 회사 (주)힐링그래스가 주님의 지상명령(마 28:19–20)에 쓰임 받고자 시작한 사역입니다. 지금은 모든 사람이 무료로 사용할 수 있도록 회사가 앱 운영 비용을 감당하고 있습니다. 그러나 ETC가 계속 운영되고, 성도들을 준비시키며, 아직 복음을 듣지 못한 이들에게 복음을 전하기 위해서는 함께 서 줄 동역자가 더 필요합니다.<br><br>전 세계에 흩어진 성도들이 예수님을 더 깊이 알고, 한 가족으로 서로를 위해 기도하며, 아직 복음을 듣지 못한 이들에게 기쁜 소식을 전할 준비가 되기를 소망합니다.<br><br>우리는 이름보다 믿음과 열매로 알려지기를 원합니다. 교회와 사역 동역자분들께는 문의 시 추천과 확인 자료를 기꺼이 드립니다.",
+parEy:"동역하기",parH:"이 일은 작은 회사 하나의 힘보다 큽니다",parP:"새로운 언어 하나, 서버 하나, 번역 하나에도 비용이 들고, 무엇보다 기도가 필요합니다. 마음에 감동이 있으시다면 함께해 주세요.",
+parList:"<li><b>기도로</b> — ETC와 이 앱을 사용할 모든 이들을 위해 기도해 주세요.</li><li><b>재능으로</b> — 번역, 디자인, 신학 검토, 기술 지원으로 섬겨 주세요.</li><li><b>동역으로</b> — ETC가 모든 성도에게, 모든 언어로, 광고 없이 무료로 유지되도록 함께해 주세요.</li>",
+parV:"“추수할 것은 많되 일꾼은 적으니” — 마태복음 9:37",parBtn:"동역자로 함께하기",
+f2s:"지금은 서울의 (주)힐링그래스가 비용을 감당하며, 동역자들과 함께 자라 갑니다."});
+
+function setLang(l){if(!T[l])l='en';document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>{e.innerHTML=T[l][e.dataset.t]||T.en[e.dataset.t]||''});document.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));try{localStorage.setItem('etc-lang',l)}catch(_){}}
+document.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+let start='en';try{start=localStorage.getItem('etc-lang')||''}catch(_){}
+if(!start){const n=(navigator.language||'en').slice(0,2);start=T[n]?n:'en'}
+const q=new URLSearchParams(location.search).get('lang');if(q)start=q;
+setLang(start);document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
