@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Experience The Christ (ETC) · A free Christian companion app</title>
-<meta name="description" content="Experience The Christ (ETC) is a free, non-commercial Christian companion app for prayer, Scripture and quiet time in English, Korean, Hindi and Bengali.">
+<meta name="description" content="Experience The Christ (ETC) is a free Christian companion app for prayer, Scripture and quiet time in English, Korean, Hindi and Bengali.">
 <meta property="og:title" content="Experience The Christ (ETC)">
 <meta property="og:description" content="A free Christian companion app for prayer, Scripture and quiet time.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Cdefs%3E%3ClinearGradient id=%22gd%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23ecbf5e%22/%3E%3Cstop offset=%221%22 stop-color=%22%23c98b2d%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22gl%22 cx=%22.5%22 cy=%22.5%22 r=%22.5%22%3E%3Cstop offset=%220%22 stop-color=%22%23ffd98a%22 stop-opacity=%22.28%22/%3E%3Cstop offset=%221%22 stop-color=%22%23ffd98a%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3ClinearGradient id=%22bg%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23256a58%22/%3E%3Cstop offset=%221%22 stop-color=%22%2317463a%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222.5%22 fill=%22url(%23bg)%22/%3E%3Cellipse cx=%2250%22 cy=%2250%22 rx=%2240%22 ry=%2232%22 fill=%22url(%23gl)%22/%3E%3Cpath d=%22M9 74 V54 A41 41 0 0 1 91 54 V74%22 fill=%22none%22 stroke=%22%23f6efdf%22 stroke-width=%223.4%22 stroke-linecap=%22round%22 opacity=%22.95%22/%3E%3Crect x=%2247.6%22 y=%2232%22 width=%224.8%22 height=%2240%22 rx=%222.4%22 fill=%22url(%23gd)%22/%3E%3Crect x=%2238.5%22 y=%2242%22 width=%2223%22 height=%224.8%22 rx=%222.4%22 fill=%22url(%23gd)%22/%3E%3Ctext x=%2229.5%22 y=%2272%22 text-anchor=%22middle%22 font-family=%22Georgia,'Times New Roman',serif%22 font-weight=%22700%22 font-size=%2235%22 fill=%22%23f6efdf%22%3EE%3C/text%3E%3Ctext x=%2270.5%22 y=%2272%22 text-anchor=%22middle%22 font-family=%22Georgia,'Times New Roman',serif%22 font-weight=%22700%22 font-size=%2235%22 fill=%22%23f6efdf%22%3EC%3C/text%3E%3C/svg%3E">
@@ -26,6 +26,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
 .hero .mark{height:170px;width:auto;margin-bottom:22px}
 .hero h1{font:400 50px/1.12 var(--serif);margin:0 0 18px;letter-spacing:-.5px}
+.hero h1 .h1sub{display:block;font-size:.4em;line-height:1.4;margin-top:8px;opacity:.82;letter-spacing:.01em;word-break:keep-all}
 .hero p.lead{font-size:20px;color:#d8e5dc;margin:0 0 26px;max-width:34em}
 .pill{display:inline-block;border:1px solid #d4a24688;color:#f1d79e;border-radius:30px;padding:6px 16px;font-size:14px}
 .langline{margin-top:20px;color:#b9cdbf;font-size:15px}
@@ -178,7 +179,7 @@ footer a{color:var(--muted)}
 const T={
 en:{h1:"Experience The Christ",lead:"A free Christian companion for prayer, Scripture and quiet time — helping believers know Jesus personally and pray for one another around the world.",status:"Now in pilot testing · Public launch planned for January 2027",
 whatEy:"What ETC is",whatH:"A quiet place to meet with Jesus every day",whatP:"ETC brings together the Bible, a guided quiet time and a worldwide prayer family in one simple app. It is free, has no advertising and does not sell anyone’s content or data.",
-c1h:"Quiet Time",c1p:"A short daily passage chosen for where your heart is today, with prayer, reflection, underlining and gentle hymns on guitar and flute.",
+c1h:"Quiet Time",c1p:"A short daily passage chosen for where your heart is today, with prayer, reflection, underlining and gentle hymns on piano, guitar and harp.",
 c2h:"Prayer Family",c2p:"Share a prayer request and know that brothers and sisters in other countries are praying with you — and pray for them in return.",
 c3h:"Bible & classic books",c3p:"Read and listen to Scripture in four languages, with chapter guides and Christian classics such as The Pilgrim’s Progress.",
 verse:"“That I may know Him and the power of His resurrection, and the fellowship of His sufferings.”",verseRef:"PHILIPPIANS 3:10",verseP:"Our name comes from this prayer of the apostle Paul. ETC is not about information about Jesus, but about knowing Him — walking with Him day by day in His Word, in prayer, and together with His people.",
@@ -190,9 +191,9 @@ whoEy:"Who we are",whoH:"A ministry initiative of Healing Grass",
 f1b:"Free at the core",f1s:"Bible, audio Bibles, studies and prayer are free for everyone. No ads, no selling of personal data.",f2b:"Supported by business",f2s:"Funded by Healing Grass Co., Ltd., Seoul, so that the ministry stays free.",f3b:"Four languages",f3s:"English, Korean, Hindi and Bengali — with more to come.",
 conH:"Write to us",conP:"For questions, partnership, or permission and licensing enquiries, please contact us. We reply personally.",
 foot:"Experience The Christ is a ministry initiative of Healing Grass Co., Ltd.",privacy:"Privacy"},
-ko:{h1:"Experience The Christ",lead:"기도와 말씀과 큐티를 위한 무료 크리스천 동반자 앱 — 예수님을 인격적으로 알아가고, 전 세계 성도들이 서로를 위해 기도하도록 돕습니다.",status:"현재 시범 운영 중 · 2027년 1월 정식 출시 예정",
-whatEy:"ETC 소개",whatH:"매일 예수님을 만나는 고요한 자리",whatP:"ETC는 성경, 묵상 큐티, 그리고 전 세계 기도 가족을 하나의 앱에 담았습니다. 핵심 기능은 무료이며 광고가 없고, 개인정보를 판매하지 않습니다.",
-c1h:"큐티",c1p:"오늘 내 마음에 맞게 고른 짧은 본문과 기도, 묵상, 밑줄 긋기, 그리고 기타와 플루트로 연주한 잔잔한 찬송가.",
+ko:{h1:"이티씨<span class=\"h1sub\">Experience The Christ<br>그리스도를 만나다</span>",lead:"기도와 말씀과 큐티를 위한 무료 크리스천 동반자 앱 — 예수님을 인격적으로 알아가고, 전 세계 성도들이 서로를 위해 기도하도록 돕습니다.",status:"현재 시범 운영 중 · 2027년 1월 정식 출시 예정",
+whatEy:"이티씨(ETC) 소개",whatH:"매일 예수님을 만나는 고요한 자리",whatP:"ETC는 성경, 묵상 큐티, 그리고 전 세계 기도 가족을 하나의 앱에 담았습니다. 핵심 기능은 무료이며 광고가 없고, 개인정보를 판매하지 않습니다.",
+c1h:"큐티",c1p:"오늘 내 마음에 맞게 고른 짧은 본문과 기도, 묵상, 밑줄 긋기, 그리고 피아노·기타·하프로 연주한 잔잔한 찬송가.",
 c2h:"기도 가족",c2p:"기도 제목을 나누면 다른 나라의 형제자매들이 함께 기도합니다. 그리고 나도 그들을 위해 기도합니다.",
 c3h:"성경과 기독교 고전",c3p:"네 가지 언어로 성경을 읽고 듣고, 장별 안내와 『천로역정』 같은 기독교 고전도 함께 누립니다.",
 verse:"“내가 그리스도와 그 부활의 권능과 그 고난에 참여함을 알고자 하여”",verseRef:"빌립보서 3:10",verseP:"우리의 이름은 사도 바울의 이 고백에서 왔습니다. ETC는 예수님에 관한 지식이 아니라, 말씀과 기도 안에서 그리고 성도들과 함께 날마다 그분을 아는 삶을 위한 것입니다.",
@@ -203,7 +204,7 @@ whoEy:"우리는 누구인가",whoH:"(주)힐링그래스의 사역 이니셔티
 
 f1b:"핵심 기능은 무료",f1s:"성경, 오디오 성경, 성경공부, 기도는 누구에게나 무료입니다. 광고도, 개인정보 판매도 없습니다.",f2b:"사업으로 후원",f2s:"사역이 무료로 유지되도록 서울의 (주)힐링그래스가 재정을 감당합니다.",f3b:"네 가지 언어",f3s:"영어, 한국어, 힌디어, 벵골어 — 앞으로 더 늘어납니다.",
 conH:"문의하기",conP:"궁금한 점, 협력, 저작권 사용 허락 문의는 언제든 연락해 주세요. 직접 답장드립니다.",
-foot:"Experience The Christ는 (주)힐링그래스의 사역 이니셔티브입니다.",privacy:"개인정보 처리방침"}};
+foot:"이티씨(Experience The Christ)는 (주)힐링그래스의 사역 이니셔티브입니다.",privacy:"개인정보 처리방침"}};
 Object.assign(T.en,{
 lead:"A free Christian companion app that unites believers around the world in prayer, grounds them in God’s Word, and equips them to stand firm and share the hope of the gospel.",
 whatEy:"What makes ETC different",whatH:"More than a Bible app — a praying, equipped family",
@@ -213,19 +214,19 @@ c2h:"Praying for the nations",c2p:"Mission news from the field invites every bel
 c3h:"The full armour of God",c3p:"Our Faith Defence section gives clear, biblical answers to common questions and to false teachings, so believers are not shaken or misled (Ephesians 6:10–18).",
 c4h:"Ready to give an answer",c4p:"Bible studies help believers explain their faith “with gentleness and respect” to people of every background and belief (1 Peter 3:15).",
 c5h:"Scripture and classics, any time",c5p:"Read and listen to the Bible in four languages — traditional audio Bibles and dramatised audio options — plus Christian classics such as The Pilgrim’s Progress.",
-c6h:"A daily quiet time",c6p:"A short passage chosen for where your heart is today, with prayer, reflection, underlining and gentle hymns on guitar and flute.",
+c6h:"A daily quiet time",c6p:"A short passage chosen for where your heart is today, with prayer, reflection, underlining and gentle hymns on piano, guitar and harp.",
 whoH:"A ministry initiative of Healing Grass",
 whoP:"ETC is created and funded by Healing Grass Co., Ltd., a Seoul-based company that supports this ministry through its business so the app can stay free for everyone. The work is carried out by an interdenominational team of believers, led by an ordained pastor with more than twenty years of cross-cultural mission experience."});
 Object.assign(T.ko,{
 lead:"전 세계 성도들을 기도로 하나 되게 하고, 말씀 위에 굳게 세우며, 진리에 서서 복음의 소망을 전하도록 준비시키는 무료 크리스천 동반자 앱입니다.",
-whatEy:"ETC가 다른 점",whatH:"성경 앱을 넘어 — 함께 기도하고 무장하는 가족",
+whatEy:"이티씨(ETC)가 다른 점",whatH:"성경 앱을 넘어 — 함께 기도하고 무장하는 가족",
 whatP:"좋은 성경 앱과 큐티 앱은 많습니다. ETC는 성도들을 한 가족으로 묶습니다. 서로를 위해 기도하고, 전 세계 하나님의 선교를 위해 기도하며, 진리에 굳게 서서 그 진리를 사랑으로 전하는 담대함을 함께 키워 갑니다.",
 c1h:"전 세계 기도 가족",c1p:"기도 제목을 나누면 다른 나라의 형제자매들이 함께 기도합니다. 나도 그들을 위해 기도하고, 응답의 소식을 함께 듣습니다.",
 c2h:"열방을 위한 기도",c2p:"선교 현장의 소식을 통해 아직 그리스도를 알지 못하는 사람들과 지역에 복음이 전해지도록 모든 성도가 함께 기도합니다.",
 c3h:"하나님의 전신갑주",c3p:"‘믿음 지키기’ 코너는 흔한 질문과 잘못된 가르침에 대해 성경적이고 분명한 답을 제공하여, 성도들이 흔들리거나 미혹되지 않도록 돕습니다(엡 6:10–18).",
 c4h:"대답할 것을 준비하라",c4p:"성경공부를 통해 어떤 배경과 신앙을 가진 사람에게도 ‘온유와 두려움으로’ 자신의 믿음을 설명할 수 있도록 돕습니다(벧전 3:15).",
 c5h:"언제든 말씀과 고전을",c5p:"네 가지 언어로 성경을 읽고 듣습니다 — 전통적인 오디오 성경과 드라마 성경까지. 『천로역정』 같은 기독교 고전도 함께 누립니다.",
-c6h:"매일의 큐티",c6p:"오늘 내 마음에 맞게 고른 짧은 본문과 기도, 묵상, 밑줄 긋기, 그리고 기타와 플루트로 연주한 잔잔한 찬송가.",
+c6h:"매일의 큐티",c6p:"오늘 내 마음에 맞게 고른 짧은 본문과 기도, 묵상, 밑줄 긋기, 그리고 피아노·기타·하프로 연주한 잔잔한 찬송가.",
 whoH:"(주)힐링그래스의 사역 이니셔티브",
 whoP:"ETC는 서울의 (주)힐링그래스가 만들고 재정을 감당합니다. 회사는 사업을 통해 이 사역을 후원하며, 앱이 모든 사람에게 무료로 유지되도록 합니다. 사역은 초교파 성도들로 이루어진 팀이 맡고 있으며, 20년 이상 타문화 선교 경험을 가진 안수받은 목사가 이끌고 있습니다."});
 Object.assign(T.en,{whoEy:"Who we are",whoH:"Soli Deo Gloria — all glory to God alone",
@@ -240,8 +241,8 @@ parEy:"동역하기",parH:"이 일은 작은 회사 하나의 힘보다 큽니�
 parList:"<li><b>기도로</b> — ETC와 이 앱을 사용할 모든 이들을 위해 기도해 주세요.</li><li><b>재능으로</b> — 번역, 디자인, 신학 검토, 기술 지원으로 섬겨 주세요.</li><li><b>동역으로</b> — ETC가 모든 성도에게, 모든 언어로, 광고 없이 무료로 유지되도록 함께해 주세요.</li>",
 parV:"“추수할 것은 많되 일꾼은 적으니” — 마태복음 9:37",parBtn:"동역자로 함께하기",
 f2s:"지금은 서울의 (주)힐링그래스가 비용을 감당하며, 동역자들과 함께 자라 갑니다."});
-Object.assign(T.en,{fundEy:"How ETC is funded",fundH:"Free to use, with optional support",fundP:"ETC is free to download. The Bible text, audio Bibles, dramatised Bibles, Bible studies, prayer features and all other core features are <b>free for everyone and will always remain free</b>. No Scripture content is ever placed behind a paywall.<br><br>An <b>optional membership</b> covers only the running costs of the AI companion and the ongoing development and maintenance of the app. Separately, some <b>books licensed from other publishers</b> may be offered for purchase. Users may also give <b>voluntary gifts</b> to support mission work."});
-Object.assign(T.ko,{fundEy:"ETC 운영 방식",fundH:"누구나 무료로, 원하는 분은 후원으로",fundP:"ETC는 무료로 내려받아 사용할 수 있습니다. 성경 본문, 오디오 성경, 드라마 성경, 성경공부, 기도 기능 등 모든 핵심 기능은 <b>누구에게나 무료이며 앞으로도 계속 무료입니다</b>. 성경 콘텐츠를 유료로 제한하는 일은 없습니다.<br><br><b>선택형 멤버십</b>은 AI 동반자 운영 비용과 앱의 개발·유지보수 비용만을 위한 것입니다. 이와 별도로 다른 출판사로부터 정식 계약한 <b>일부 도서</b>는 구매 형태로 제공될 수 있습니다. 또한 선교를 위한 <b>자발적 후원</b>에 참여하실 수 있습니다."});
+Object.assign(T.en,{fundEy:"How ETC is funded",fundH:"Free to use, with optional support",fundP:"ETC is free to download. The Bible text, audio Bibles, dramatised Bibles, Bible studies, prayer features and all other core features are <b>free for everyone and will always remain free</b>. No Scripture content is ever placed behind a paywall.<br><br>An <b>optional membership</b> covers only the running costs of the AI companion and the ongoing development and maintenance of the app. Books in the app are <b>free</b> — Christian classics in the public domain and books we have permission to share. We do not sell books. Users may also give <b>voluntary gifts</b> to support mission work."});
+Object.assign(T.ko,{fundEy:"이티씨(ETC) 운영 방식",fundH:"누구나 무료로, 원하는 분은 후원으로",fundP:"ETC는 무료로 내려받아 사용할 수 있습니다. 성경 본문, 오디오 성경, 드라마 성경, 성경공부, 기도 기능 등 모든 핵심 기능은 <b>누구에게나 무료이며 앞으로도 계속 무료입니다</b>. 성경 콘텐츠를 유료로 제한하는 일은 없습니다.<br><br><b>선택형 멤버십</b>은 AI 동반자 운영 비용과 앱의 개발·유지보수 비용만을 위한 것입니다. 앱 안의 도서는 저작권이 만료된 기독교 고전과 사용 허락을 받은 책으로, <b>모두 무료</b>입니다. 도서는 판매하지 않습니다. 또한 선교를 위한 <b>자발적 후원</b>에 참여하실 수 있습니다."});
 
 function setLang(l){if(!T[l])l='en';document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>{e.innerHTML=T[l][e.dataset.t]||T.en[e.dataset.t]||''});document.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));try{localStorage.setItem('etc-lang',l)}catch(_){}}
 document.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
